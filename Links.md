@@ -1,0 +1,1 @@
+https://www.researchgate.net/publication/277273275_Problema_de_la_mochila_irrestricta_bidimensional_guillotinada
